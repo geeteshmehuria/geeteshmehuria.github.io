@@ -1,6 +1,6 @@
 import React from "react";
 import styled from "styled-components";
-import { FaGithub, FaLinkedin, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import { Bio } from "../../data/constants";
 import { SectionWrap, SectionInner, Kicker, Heading, Lead, Glow } from "../ui/Section";
 import Reveal from "../Reveal";
@@ -104,12 +104,6 @@ const Contact = () => {
       icon: <FaLinkedin />,
       label: "LinkedIn",
       value: "geetesh-mehuria",
-      href: Bio.linkedin,
-    },
-    {
-      icon: <FaMapMarkerAlt />,
-      label: "Location",
-      value: Bio.location,
       href: Bio.linkedin,
     },
   ];
